@@ -1,0 +1,27 @@
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+*.orig
+
+# Source maps and local build artifacts
+*.map
+node_modules/
+vendor/
+.env
+.env.*
+
+# Local unused folders
+indel honda/
