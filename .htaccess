@@ -1,5 +1,6 @@
 # Enable URL rewriting
 RewriteEngine On
+RewriteBase /
 
 # ------------------------------------------------------
 # 1. Redirect /index.html → homepage /
@@ -12,7 +13,7 @@ RewriteRule ^index\.html$ / [R=301,L]
 #    Example: /about.html → /about
 # ------------------------------------------------------
 RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?]
-RewriteRule ^ %1 [R=301,L]
+RewriteRule ^ /%1 [R=301,L]
 
 # ------------------------------------------------------
 # 3. Internally rewrite clean URLs → serve .html files
