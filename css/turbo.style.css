@@ -1267,7 +1267,8 @@ margin-bottom:5px
 }
 .media-object.img-thumbnail,.nav>li>a>img
 {
-max-width:none
+max-width:100px;
+height: auto;
 }
 input[type=search]
 {
@@ -18668,7 +18669,7 @@ padding:12px 0
 .home-two-nav.navbar.navbar-default .navbar-brand
 {
 display:block;
-padding-top:10px
+/*padding-top:10px*/
 }
 .home-two-nav .navbar-nav li.logo
 {
@@ -21139,7 +21140,7 @@ background:transparent !important
 }
 .child-tab-wrapper .rq-tab-car-details .car-details-option
 {
-margin-top:70px;
+margin-top:85px;
 position:relative;
 display:flex;
 justify-content:space-around;
@@ -23562,9 +23563,12 @@ color:#e60121
 }
 .listing-single .listing-img
 {
-width:100%;
-position:relative;
-display:block
+    width: 100%;
+    position: relative;
+    display: flex;
+    min-height: 205px;
+    justify-content: center;
+    align-items: center;
 }
 .listing-single .listing-details
 {
