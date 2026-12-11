@@ -313,23 +313,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="rq-counting-list home-two-version">
             <ul class="list-unstyled">
               <li>
-                <span class="count-result" data-to="6234" data-speed="5000"></span>
+                <span class="count-result" data-to="12000" data-speed="5000"></span>
                 <span class="count-category">Customers</span>
               </li>
               <li>
-                <span class="count-result" data-to="4" data-speed="8000"></span>
+                <span class="count-result" data-to="6" data-speed="8000"></span>
                 <span class="count-category">Models</span>
               </li>
               <li>
-                <span class="count-result" data-to="8" data-speed="5000"></span>
+                <span class="count-result" data-to="11" data-speed="5000"></span>
                 <span class="count-category">Years</span>
               </li>
             </ul>
             
             <script>
               function startCounter(el) {
-                let countTo = parseInt(el.getAttribute("data-to"));
-                let speed = parseInt(el.getAttribute("data-speed"));
+                if (window.jQuery && window.jQuery(el).data("countTo")) {
+                  window.jQuery(el).countTo("stop");
+                }
+                let countTo = parseInt(el.getAttribute("data-to").replace(/,/g, ""), 10);
+                let speed = parseInt(el.getAttribute("data-speed"), 10);
                 let interval = 30; // Update interval in milliseconds
                 let step = Math.ceil(countTo / (speed / interval)); // Calculate step size
                 let count = 0;
@@ -340,7 +343,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     count = countTo; // Ensure the final value is exact
                     clearInterval(counter);
                   }
-                  el.textContent = count;
+                  el.textContent = count.toLocaleString("en-US");
                 }, interval);
               }
             
