@@ -160,7 +160,7 @@
                           <li>Working Hours:<span> 9:00 AM to 6:00 PM</span></li>
                           <li>location: <span>Near Cosmopolitan Club, Kadamkode, Chandranagar , Cosmopolitan Club, Palakkad, Kerala - 678007</span></li>
                           <!--<li>Sales: <span>+91755 888 7070</span></li>-->
-                          <li>Service: <span>+91 755 888 7042</span</li>
+                          <li>Service: <span>+91 755 888 7042</span></li>
                           <br>
                           <br>
                         </ul>
@@ -214,7 +214,7 @@
                     <div class="col-md-4 col-sm-6 list-item-cstm">
                     <div class="listing-single">
                       <div class="listing-img">
-                        <img src="./img/showroom/showroom1.jpg" alt="Indel Honda Tirur">
+                        <img src="./img/showroom/showroom-new.jpeg" alt="Indel Honda Tirur">
                       </div>
 
                       <div class="listing-details">
@@ -307,6 +307,55 @@
                       </div>
                     </div>
                   </div>
+                  <!-- 5 -->
+                  <div class="col-md-4 col-sm-6 list-item-cstm">
+                    <div class="listing-single">
+                      <div class="listing-img">
+                        <img src="./img/showroom/showroom1.jpg" alt="Indel Honda Perinthalmanna">
+                      </div>
+
+                      <div class="listing-details">
+                        <span><span style="color: red;">Malappuram-Perinthalmanna</span></span>
+
+                        <h3 class="car-name">
+                          <a href="#">Indel Honda</a>
+                        </h3>
+
+                        <ul class="rating-list">
+                          <li><i class="ion-star"></i></li>
+                          <li><i class="ion-star"></i></li>
+                          <li><i class="ion-star"></i></li>
+                          <li><i class="ion-star"></i></li>
+                          <li><i class="ion-star"></i></li>
+                        </ul>
+
+                        <ul>
+                          <li><span>Sales / Service</span></li>
+                          <li>Location:
+                            <span>
+                              38 Mile, Puzhakkattiri, Panangagara Road, Ramapuram Town,<br>
+                              Perinthalmanna – 679321
+                            </span>
+                          </li>
+                          <li>Sales: <span>7558887038</span></li>
+                          <li>Web call: <span>9619662181</span></li>
+                          <br>
+                        </ul>
+
+                        <div class="listing-footer">
+                          <span>
+                            <a href="https://maps.app.goo.gl/tFw6FmHGypnHbHBPA?g_st=awb" target="_blank">
+                              Location
+                            </a>
+                          </span>
+                          <span>
+                            <a href="tel:+917558887038" class="price">Call Now</a>
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
                 </div>
               </div>
               <!-- <div class="rq-pagination">
@@ -410,9 +459,48 @@
     <script type="text/javascript" src="js/scripts.js" ></script>
 
     <style>
-      .list-item-cstm{
-    float: right;
-}
+      .rq-listing-choose .row {
+        display: flex;
+        flex-wrap: wrap;
+      }
+      .rq-listing-choose .row:before,
+      .rq-listing-choose .row:after {
+        display: none;
+      }
+      .list-item-cstm {
+        float: none;
+        display: flex;
+      }
+      @media (max-width: 767px) {
+        .list-item-cstm {
+          width: 100%;
+        }
+      }
+      .list-item-cstm .listing-single {
+        width: 100%;
+      }
+      .rq-listing-grid .list-item-cstm .listing-single {
+        display: flex;
+        flex-direction: column;
+      }
+      .rq-listing-grid .list-item-cstm .listing-img {
+        height: 220px;
+        min-height: 220px;
+        overflow: hidden;
+      }
+      .rq-listing-grid .list-item-cstm .listing-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .rq-listing-grid .list-item-cstm .listing-details {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+      }
+      .rq-listing-grid .list-item-cstm .listing-details .listing-footer {
+        margin-top: auto;
+      }
     </style>
   </body>
 </html>
